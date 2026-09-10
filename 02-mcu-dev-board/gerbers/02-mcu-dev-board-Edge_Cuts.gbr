@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
+%TF.CreationDate,2026-09-07T01:28:55+07:00*%
+%TF.ProjectId,02-mcu-dev-board,30322d6d-6375-42d6-9465-762d626f6172,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-09-07 01:28:55*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.200000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X46500000Y-34500000D02*
+X105000000Y-34500000D01*
+X105000000Y-81000000D01*
+X46500000Y-81000000D01*
+X46500000Y-34500000D01*
+M02*
