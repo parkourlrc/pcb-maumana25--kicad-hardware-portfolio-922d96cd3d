@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "3fcec418-e719-4f40-98ae-bea9e6930d11")
 	(paper "A4")
+	(title_block
+		(title "MCU Dev Board")
+		(date "2026-09-07")
+		(rev "1.0")
+		(company "Ivan AM")
+	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle"
 			(pin_names

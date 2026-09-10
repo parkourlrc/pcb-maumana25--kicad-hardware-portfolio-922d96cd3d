@@ -29,7 +29,8 @@ fp-info-cache
 *.net
 
 # Editor / IDE
-.history/          # VS Code "Local History" extension snapshots
+# .history/ = VS Code "Local History" extension snapshots
+.history/
 .vscode/
 *.swp
 *.swo
@@ -38,6 +39,3 @@ fp-info-cache
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Assistant / session scratch output — not part of the deliverable
-Claude outputs/
