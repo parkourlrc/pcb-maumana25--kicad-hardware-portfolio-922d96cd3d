@@ -53,7 +53,7 @@ Portofolio-kicad/
 │   ├── ROADMAP.md                        ← remaining scope for boards 03–04
 │   └── kicad-for-eagle-proteus-users.md  ← Eagle/Proteus → KiCad workflow mapping
 ├── 01-usb-uart-breakout/
-│   ├── usb-uart-breakout.md              ← board documentation
+│   ├── README.md                        ← board documentation
 │   ├── 01-usb-uart-breakout.kicad_pro / .kicad_sch / .kicad_pcb
 │   ├── gerbers/                          ← fab-ready Gerber + drill files
 │   ├── bom/                              ← BOM CSV + interactive HTML BOM
@@ -65,8 +65,8 @@ Portofolio-kicad/
 ```
 
 Each board's KiCad project sits directly at the top level of its folder (no nested
-sub-folder), alongside its `gerbers/`, `bom/`, `images/`, and a documentation file
-named after the board rather than `README.md`. Backup, autosave, and machine-specific
+sub-folder), alongside its `gerbers/`, `bom/`, `images/`, and a `README.md` that
+GitHub renders when the folder is opened. Backup, autosave, and machine-specific
 files (`*.kicad_prl`, `*-backups/`, `_autosave-*`) are git-ignored; everything needed
 to open a project or send it to a fab house is committed.
 
